@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="Springlock icon"></p>
+<p align="center"><img src="icon.png" width="128" alt="Springlock icon"></p>
 <h1 align="center">SPRINGLOCK</h1>
 <p align="center">Неофициальный хоррор-аддон по мотивам Five Nights at Freddy’s</p>
 <p align="center">
