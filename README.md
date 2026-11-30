@@ -1,6 +1,7 @@
 <p align="center"><img src="icon.png" width="128" alt="Springlock icon"></p>
 <h1 align="center">SPRINGLOCK</h1>
 <p align="center">An unofficial Five Nights at Freddy’s-inspired horror add-on for Minecraft Bedrock</p>
+<p align="center"><strong>Official developer of the Springlock Bedrock port — ZRAZEFINE.</strong></p>
 <p align="center">
   <img src="https://img.shields.io/badge/release-1.0-8b7339?style=flat-square" alt="Release 1.0">
   <img src="https://img.shields.io/badge/Minecraft-Bedrock-438540?style=flat-square" alt="Minecraft Bedrock">
