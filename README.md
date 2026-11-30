@@ -42,8 +42,6 @@ Springlock brings FNaF-inspired atmosphere to Minecraft Bedrock through interact
 4. Create a world or back up an existing world. Enable the Springlock 1.0 resource and behavior packs in world settings.
 5. Open the world; Creative mode is recommended for exploring the features.
 
-**Upgrading from development builds (3.x):** Minecraft may treat 1.0 as an older pack version. Back up worlds, deactivate and remove the old packs from Minecraft storage, then import and enable 1.0. Do not delete the world. Pack UUIDs are unchanged, but migration has not been separately tested.
-
 ## Quick start
 
 - Find Spring Bonnie Suit Stand, Springtrap Suit Stand, or Fredbear Suit Stand in Creative inventory and place a stand.
