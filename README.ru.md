@@ -12,6 +12,16 @@
 
 ---
 
+<h2 align="center">Официальный трейлер</h2>
+
+<p align="center">
+  <a href="https://youtu.be/tidQ9A11_B8">
+    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/maxresdefault.jpg" width="800" alt="Официальный трейлер">
+  </a>
+</p>
+
+---
+
 ## Об аддоне
 
 Springlock переносит атмосферу FNaF в Minecraft Bedrock: интерактивные костюмы, манекены, механизмы обслуживания, выступления, призраки и вентиляция. Аддон подходит для тематических карт и ролевых сценариев.
