@@ -12,6 +12,16 @@
 
 ---
 
+<h2 align="center"><a href="https://youtu.be/tidQ9A11_B8">Official Trailer</a></h2>
+
+<p align="center">
+  <a href="https://youtu.be/tidQ9A11_B8">
+    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/hqdefault.jpg" width="640" alt="Official Trailer">
+  </a>
+</p>
+
+---
+
 ## About
 
 Springlock brings FNaF-inspired atmosphere to Minecraft Bedrock through interactive costumes, suit stands, maintenance, stage performances, ghosts, and ventilation. It is designed for themed maps and roleplay scenarios.
