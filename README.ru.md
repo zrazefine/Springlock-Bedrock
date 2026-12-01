@@ -12,11 +12,11 @@
 
 ---
 
-<h2 align="center"><a href="https://youtu.be/tidQ9A11_B8">Официальный трейлер</a></h2>
+<h2 align="center">Официальный трейлер</h2>
 
 <p align="center">
   <a href="https://youtu.be/tidQ9A11_B8">
-    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/hqdefault.jpg" width="640" alt="Официальный трейлер">
+    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/hqdefault.jpg" width="520" alt="Официальный трейлер">
   </a>
 </p>
 

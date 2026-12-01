@@ -12,11 +12,11 @@
 
 ---
 
-<h2 align="center"><a href="https://youtu.be/tidQ9A11_B8">Official Trailer</a></h2>
+<h2 align="center">Official Trailer</h2>
 
 <p align="center">
   <a href="https://youtu.be/tidQ9A11_B8">
-    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/hqdefault.jpg" width="640" alt="Official Trailer">
+    <img src="https://i.ytimg.com/vi/tidQ9A11_B8/hqdefault.jpg" width="520" alt="Official Trailer">
   </a>
 </p>
 
