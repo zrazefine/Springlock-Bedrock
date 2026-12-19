@@ -4,7 +4,7 @@
 <p align="center">Официальный разработчик порта Springlock на Minecraft Bedrock — ZRAZEFINE.</p>
 <p align="center"><a href="https://youtube.com/@onezraze">YouTube</a> · <a href="https://t.me/onetoller">Telegram</a></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/release-1.0-8b7339?style=flat-square" alt="Release 1.0">
+  <img src="https://img.shields.io/badge/release-1.1-8b7339?style=flat-square" alt="Release 1.1">
   <img src="https://img.shields.io/badge/Minecraft-Bedrock-438540?style=flat-square" alt="Minecraft Bedrock">
   <img src="https://img.shields.io/badge/target-26.51-555555?style=flat-square" alt="Target 26.51">
 </p>
@@ -48,10 +48,10 @@ Springlock переносит атмосферу FNaF в Minecraft Bedrock: ин
 
 ## Установка (iOS / iPadOS / Android / Windows)
 
-1. Откройте [Releases](../../releases/latest) и скачайте `Springlock_1.0.mcaddon` из раздела Assets.
+1. Откройте [Releases](../../releases/latest) и скачайте `Springlock_1.1.mcaddon` из раздела Assets.
 2. Откройте файл через Minecraft (на iPad — через приложение «Файлы», при необходимости воспользуйтесь меню «Поделиться»).
 3. Дождитесь импорта ресурс-пака и пакета поведения.
-4. Создайте мир или сделайте резервную копию существующего. В настройках мира активируйте оба пакета Springlock 1.0.
+4. Создайте мир или сделайте резервную копию существующего. В настройках мира активируйте оба пакета Springlock 1.1.
 5. Откройте мир. Для знакомства с аддоном удобнее творческий режим.
 
 ## Быстрый старт
