@@ -4,7 +4,7 @@
 <p align="center">Official developer of the Springlock Bedrock port — ZRAZEFINE.</p>
 <p align="center"><a href="https://youtube.com/@onezraze">YouTube</a> · <a href="https://t.me/onetoller">Telegram</a></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/release-1.0-8b7339?style=flat-square" alt="Release 1.0">
+  <img src="https://img.shields.io/badge/release-1.1-8b7339?style=flat-square" alt="Release 1.1">
   <img src="https://img.shields.io/badge/Minecraft-Bedrock-438540?style=flat-square" alt="Minecraft Bedrock">
   <img src="https://img.shields.io/badge/target-26.51-555555?style=flat-square" alt="Target 26.51">
 </p>
@@ -48,10 +48,10 @@ Springlock brings FNaF-inspired atmosphere to Minecraft Bedrock through interact
 
 ## Installation
 
-1. Open [Releases](../../releases/latest) and download `Springlock_1.0.mcaddon` from Assets.
+1. Open [Releases](../../releases/latest) and download `Springlock_1.1.mcaddon` from Assets.
 2. Open the file with Minecraft. On iPad/iPhone, use the Files app and the Share menu if necessary.
 3. Wait for both packs to import.
-4. Create a world or back up an existing world. Enable the Springlock 1.0 resource and behavior packs in world settings.
+4. Create a world or back up an existing world. Enable the Springlock 1.1 resource and behavior packs in world settings.
 5. Open the world; Creative mode is recommended for exploring the features.
 
 ## Quick start
